@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "affiliate-program-skills",
+  "description": "Set an affiliate program's terms from what similar programs publish, and find and check the first publishers to promote it.",
+  "version": "1.0.0",
+  "author": {
+    "name": "BestAffiliatePrograms.cc",
+    "url": "https://bestaffiliateprograms.cc"
+  },
+  "homepage": "https://bestaffiliateprograms.cc/program-owners/find-affiliates",
+  "repository": "https://github.com/founden-bot/affiliate-program-skills",
+  "license": "MIT",
+  "keywords": [
+    "affiliate-program",
+    "commission",
+    "partnerships",
+    "marketing",
+    "saas",
+    "ecommerce"
+  ]
+}
