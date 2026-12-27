@@ -53,3 +53,9 @@ Found a mistake? Open an issue.
 ## License
 
 MIT
+
+
+## Browser Tool & Q1 2027 Self-Serve Options
+- **Competitor-Mention & Publisher Finder (first 3 free, no account):** https://bestaffiliateprograms.cc/tools/competitor-mentions ($2/publisher one-time via Stripe for extra verified publishers)
+- **Q1 2027 SaaS Publisher Audit (476 publishers counted):** https://bestaffiliateprograms.cc/blog/how-to-find-affiliates-for-saas
+- **Sponsored Program Cards (10 free Join clicks, then $1/Join click):** https://bestaffiliateprograms.cc/advertise

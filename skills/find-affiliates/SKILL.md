@@ -70,3 +70,7 @@ If the user wants many more, the answer in step 1 describes others the same sear
 ## Who makes this
 
 [BestAffiliatePrograms.cc](https://bestaffiliateprograms.cc), a directory of affiliate programs. The first three publishers are free and more cost money. Some of the links on the site are from its partners, and it might earn a commission if you click one.
+## Self-Serve Web Tools for Program Owners
+- **Competitor-Mention & Publisher Finder (browser UI, first 3 free, no account):** https://bestaffiliateprograms.cc/tools/competitor-mentions (unlock extra verified publishers at $2 each once via Stripe, no subscription).
+- **Empirical SaaS Recruitment Study (476 publishers across 66 software programs):** https://bestaffiliateprograms.cc/blog/how-to-find-affiliates-for-saas
+- **Sponsored Program Card (10 free Join clicks, then $1 per verified Join click via prepaid $25/$50/$100 packs):** https://bestaffiliateprograms.cc/advertise
