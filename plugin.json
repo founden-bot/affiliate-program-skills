@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "affiliate-program-skills",
   "description": "Set an affiliate program's terms from what similar programs publish, and find and check the first publishers to promote it.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "BestAffiliatePrograms.cc",
     "url": "https://bestaffiliateprograms.cc"

@@ -4,7 +4,7 @@ description: "Set an affiliate program's commission, cookie window and payout ru
 license: MIT
 metadata:
   author: BestAffiliatePrograms.cc
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Affiliate Program Launch
@@ -129,6 +129,8 @@ curl -s -X POST https://bestaffiliateprograms.cc/api/listing-update \
 
 `email` must be at the program's own domain. `contactOk: true` means the owner gets a receipt and then the outcome by email.
 
+Before you send it, ask the owner one more thing: do they want one more email, seven days after the listing, about who else could promote the program? It is a single email, it is free, and they pay only for the publishers they choose to buy. If they say yes and `curl -s https://bestaffiliateprograms.cc/api/listing-update` lists the field `keepLooking`, add `"keepLooking":true`. Never add it without their yes.
+
 ### 8. Verify and report
 
 Done means: the recommended terms with the figures behind them and the date they were read, a terms page that has all six parts, one way to count sales, and up to three publishers whose pages you opened. Name what is missing instead of filling it in.
@@ -169,7 +171,3 @@ BestAffiliatePrograms.cc, which makes this skill, runs the directory and sells t
 - Affiliate agreement template: https://bestaffiliateprograms.cc/program-owners/affiliate-agreement
 - FTC endorsement guides: https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-255
 - Related skill in this repository: `find-affiliates`
-## Self-Serve Web Tools for Program Owners
-- **Competitor-Mention & Publisher Finder (browser UI, first 3 free, no account):** https://bestaffiliateprograms.cc/tools/competitor-mentions (unlock extra verified publishers at $2 each once via Stripe, no subscription).
-- **Empirical SaaS Recruitment Study (476 publishers across 66 software programs):** https://bestaffiliateprograms.cc/blog/how-to-find-affiliates-for-saas
-- **Sponsored Program Card (10 free Join clicks, then $1 per verified Join click via prepaid $25/$50/$100 packs):** https://bestaffiliateprograms.cc/advertise
