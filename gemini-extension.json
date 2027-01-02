@@ -1,0 +1,12 @@
+{
+  "name": "affiliate-program-skills",
+  "version": "1.1.0",
+  "description": "Q1 2027 SaaS founder toolkit for Gemini CLI: compare Stripe-native affiliate software cost curves, benchmark commission terms, and find competitor-mention publishers (3 free matches, keyless MCP).",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "bestaffiliateprograms_owners": {
+      "description": "BestAffiliatePrograms.cc owner tools: find_publishers (3 free competitor-mention publishers), compare_affiliate_software, and affiliate directory benchmarks",
+      "httpUrl": "https://bestaffiliateprograms.cc/v1/mcp"
+    }
+  }
+}
