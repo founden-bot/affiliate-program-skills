@@ -1,0 +1,5 @@
+description = "Find real blogs, newsletters, and creators already reviewing your SaaS competitors (3 free matches)."
+prompt = """
+Use `find_publishers` on the `bestaffiliateprograms_owners` MCP server for the user's product: {{args}}.
+Return the 3 free verified publisher matches with the exact competitor-comparison page URL, outreach angle, and the full resultsPage link returned by the tool (so the founder can view saved contacts, draft emails, and CSV export at https://bestaffiliateprograms.cc/tools/competitor-mentions?utm_source=gemini-app).
+"""
