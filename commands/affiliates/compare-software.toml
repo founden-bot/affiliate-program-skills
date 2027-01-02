@@ -1,0 +1,5 @@
+description = "Compare SaaS affiliate software pricing on Stripe, Paddle, Shopify, or WooCommerce."
+prompt = """
+Use `compare_affiliate_software` on the `bestaffiliateprograms_owners` MCP server for the user's billing setup and monthly affiliate revenue target: {{args}} (default to Stripe if unspecified).
+Present verified monthly cost comparisons across Post Affiliate Pro, FirstPromoter, Rewardful, Partnero, Reditus, Tapfiliate, and Dub, and link https://bestaffiliateprograms.cc/affiliate-software?utm_source=gemini-app.
+"""
